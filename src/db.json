@@ -1,0 +1,99 @@
+{
+  "products": [
+    {
+      "productName": "Girl Painting🖼️",
+      "price": "60",
+      "stock": "10",
+      "category": "Paintings",
+      "imageUrl": "https://i.pinimg.com/736x/c7/3a/83/c73a83a02ab508dc96b3b03670509995.jpg",
+      "description": "Best Selling Paintings",
+      "id": "VQyJZJbXye0"
+    },
+    {
+      "title": "Laptop",
+      "price": 50000,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/200",
+      "id": "-kgF7V2NC-A"
+    },
+    {
+      "productName": "Girl Image🌈",
+      "price": "10",
+      "stock": "180",
+      "category": "Clothes",
+      "imageUrl": "https://i.pinimg.com/736x/e6/20/88/e620882c4005bf6640a98128b885fff9.jpg",
+      "description": "Girl Dress",
+      "id": "r99lyhCG-j0"
+    },
+    {
+      "imageUrl": "https://imgs.search.brave.com/40V6-kWDtphv7xk1ZkY3c7FB_mZw3IEzcNWOad93rCA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9mZXJy/ZXJvLXJvY2hlci1w/cmVtaXVtLWNob2Nv/bGF0ZXMtZ29sZGVu/LWdsaXR0ZXItYmFj/a2dyb3VuZC1pdGFs/eS1kZWNlbWJlci0z/NDg2OTY5OTYuanBn",
+      "productName": "Ferrero Rocher🍫",
+      "price": "50",
+      "stock": "5",
+      "category": "Food",
+      "description": "Sweet And Yumyy",
+      "id": "lgWf5S2HcsE"
+    },
+    {
+      "productName": "Necklace💍",
+      "price": "1000",
+      "stock": "5",
+      "category": "Necklace",
+      "imageUrl": "https://i.pinimg.com/736x/2e/b2/ef/2eb2efb6f7b200003c037734cdf5f6b8.jpg",
+      "description": "Best Necklace",
+      "id": "HQiwaOpF3ZI"
+    },
+    {
+      "title": "Necklace",
+      "price": "700",
+      "category": "Necklace",
+      "image": "https://i.pinimg.com/736x/2e/b2/ef/2eb2efb6f7b200003c037734cdf5f6b8.jpg",
+      "id": "HrlQobFXM2s"
+    },
+    {
+      "title": "Necklace",
+      "price": "300",
+      "category": "Jewellery",
+      "image": "https://i.pinimg.com/736x/2e/b2/ef/2eb2efb6f7b200003c037734cdf5f6b8.jpg",
+      "id": "oKFgLHejrNU"
+    }
+  ],
+  "users": [
+    {
+      "fullName": "Mirha Malkani",
+      "email": "mirhamalkani@gmailinator.com",
+      "password": "Pa$$w0rd!",
+      "confirmPassword": "Pa$$w0rd!",
+      "company": "Mirha",
+      "role": "user",
+      "id": "XpFT8ag-k4Q"
+    },
+    {
+      "fullName": "Aliza Malik",
+      "email": "alizamalik@gmail.com",
+      "password": "1234",
+      "confirmPassword": "1234",
+      "company": "1234",
+      "role": "user",
+      "id": "qNGqOeZYHoY"
+    },
+    {
+      "fullName": "Admin",
+      "email": "admin@gmail.com",
+      "password": "123",
+      "confirmPassword": "123",
+      "company": "admin",
+      "role": "admin",
+      "id": "XG81pkTJd5w"
+    },
+    {
+      "fullName": "Ziya Malkani",
+      "email": "ziyamalkani333@gmail.com",
+      "password": "123",
+      "confirmPassword": "123",
+      "company": "ziya",
+      "role": "user",
+      "id": "-4dvdi3w27U"
+    }
+  ]
+}
